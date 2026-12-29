@@ -1,7 +1,7 @@
 import React from 'react';
 import { QuizMode, QuizType } from '../types';
 
-type MenuMode = QuizMode | 'HAFALAN' | 'TEBAK_AYAT';
+type MenuMode = QuizMode | 'HAFALAN' | 'TEBAK_AYAT' | 'SIFAT_HURUF' | 'MAKHRAJ';
 
 interface MurojaahMenuProps {
   onSelectMode: (mode: MenuMode) => void;
@@ -30,6 +30,29 @@ export const MurojaahMenu: React.FC<MurojaahMenuProps> = ({ onSelectMode }) => {
         </svg>
       ),
       iconBg: 'bg-violet-100',
+    },
+    {
+      mode: 'SIFAT_HURUF',
+      title: 'Murajaah Sifat Huruf',
+      subtitle: 'Materi & murajaah sifat huruf hijaiyah',
+      icon: (
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-8 h-8 text-sky-600">
+          <path strokeLinecap="round" strokeLinejoin="round" d="M9.568 3H5.25A2.25 2.25 0 003 5.25v4.318c0 .597.237 1.17.659 1.591l9.581 9.581c.699.699 1.78.872 2.607.33a18.095 18.095 0 005.223-5.223c.542-.827.369-1.908-.33-2.607L11.16 3.66A2.25 2.25 0 009.568 3z" />
+          <path strokeLinecap="round" strokeLinejoin="round" d="M6 6h.008v.008H6V6z" />
+        </svg>
+      ),
+      iconBg: 'bg-sky-100',
+    },
+    {
+      mode: 'MAKHRAJ',
+      title: 'Murajaah Makhraj Huruf',
+      subtitle: 'Materi & murajaah tempat keluar huruf',
+      icon: (
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-8 h-8 text-teal-600">
+          <path strokeLinecap="round" strokeLinejoin="round" d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z" />
+        </svg>
+      ),
+      iconBg: 'bg-teal-100',
     },
     {
       mode: 'RANDOM' as QuizMode,
